@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  🎓 Estudante no IFES &nbsp;|&nbsp;
+  🎓 Estudante do IFES &nbsp;|&nbsp;
   💻 Java, JavaFX, Node.js e Python &nbsp;|&nbsp;
   🤖 Explorando Machine Learning e Visão Computacional
 </p>
