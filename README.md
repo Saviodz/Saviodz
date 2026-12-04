@@ -36,7 +36,6 @@
 
 ---
 
-[![Gráfico de atividades](https://github-readme-activity-graph.vercel.app/graph?username=Saviodz&theme=github-compact)](https://github.com/Saviodz)
 
 
 <picture>
